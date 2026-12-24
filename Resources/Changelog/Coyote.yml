@@ -5381,3 +5381,50 @@ Entries:
   id: 562
   time: '2026-12-24T03:45:23.0000000+00:00'
   url: https://github.com/LoneStarSS14/lonestar-frontier/pull/385
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        More mantis clothes are in circulation, as well as mantis furniture and
+        mnemolith ore.
+    - type: Add
+      message: Mnemolith ore and ediolite can be mined on chromite asteroids.
+    - type: Tweak
+      message: Some mantis clothes may be selected through loadouts.
+  id: 563
+  time: '2026-12-24T08:29:38.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/387
+- author: archee1
+  changes:
+    - type: Fix
+      message: burn and brute injectors now inject fully again.
+  id: 564
+  time: '2026-12-24T08:34:02.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/393
+- author: archee1
+  changes:
+    - type: Fix
+      message: >-
+        Medical assemblers only accept reagents from containers it can remove
+        from for its recipes such as beakers or jugs, and not from syringes or
+        other medipens. (Prevents reagent dupe).
+  id: 565
+  time: '2026-12-24T11:27:58.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/394
+- author: archee1
+  changes:
+    - type: Add
+      message: >-
+        2 new gunfridge variants, sec-wiz (unused) and merc-wiz, replacing
+        default mapped punk-vends on shuttles.
+    - type: Tweak
+      message: >-
+        You can now purchase gunfridges from the bounty vend and exped flatpack
+        vend.
+    - type: Tweak
+      message: Ships that came with a bang-wiz now come with a merc-wiz.
+    - type: Tweak
+      message: bang-wiz now uses randomized visuals instead of punk graffiti.
+  id: 566
+  time: '2026-12-24T12:23:23.0000000+00:00'
+  url: https://github.com/LoneStarSS14/lonestar-frontier/pull/381
