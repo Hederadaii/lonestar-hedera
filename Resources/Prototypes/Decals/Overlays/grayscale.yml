@@ -1,10 +1,20 @@
 - type: decal
+  id: Overlays
+  abstract: true
+
+- type: decal
   id: FullTileOverlayGreyscale
   tags: ["station", "overlay"]
   defaultCustomColor: true
   sprite:
     sprite: Decals/Overlays/greyscale.rsi
     state: fulltile_overlay
+
+# Brick
+- type: decal
+  id: Brick
+  parent: Overlays
+  abstract: true
 
 - type: decal
   id: BrickBoxOverlay
@@ -261,6 +271,11 @@
   sprite:
     sprite: Decals/Overlays/greyscale.rsi
     state: herringbone
+
+- type: decal
+  id: MiniTile
+  parent: Overlays
+  abstract: true
 
 - type: decal
   id: MiniTileOverlay

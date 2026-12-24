@@ -1,4 +1,13 @@
 ﻿- type: decal
+  id: BrickTile
+  abstract: true
+
+- type: decal
+  id: BrickTileDark
+  parent: BrickTile
+  abstract: true
+
+- type: decal
   id: BrickTileDarkBox
   tags: ["station", "markings"]
   sprite:
