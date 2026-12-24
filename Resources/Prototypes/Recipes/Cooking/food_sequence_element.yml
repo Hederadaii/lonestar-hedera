@@ -1372,6 +1372,16 @@
   - sprite: Objects/Fun/Plushies/lizard.rsi
     state: plushie_lizard_inversed
 
+# Jenn Plushie
+
+- type: foodSequenceElement
+  id: JennPlushie
+  scale: 0.8, 0.8
+  name: food-sequence-cotton-burger-content-plushie-jenn
+  sprites:
+  - sprite: Objects/Fun/Plushies/jenn.rsi
+    state: icon
+
 # Experiment Plushie
 
 - type: foodSequenceElement

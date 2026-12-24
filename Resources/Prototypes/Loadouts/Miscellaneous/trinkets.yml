@@ -41,6 +41,12 @@
     back:
     - PlushieSpaceLizard
 
+- type: loadout
+  id: PlushieJenn
+  storage:
+    back:
+    - PlushieJenn
+
 - type: loadout # Coyote: Add Expie plushie to loadout
   id: PlushieExperiment
   price: 500

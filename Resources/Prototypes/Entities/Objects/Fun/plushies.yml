@@ -332,6 +332,32 @@
 
 - type: entity
   parent: BasePlushie
+  id: PlushieJenn
+  name: jenn plushie
+  description: Smells like vanilla and dominance.
+  components:
+  - type: Sprite
+    sprite: Objects/Fun/Plushies/jenn.rsi
+    state: icon
+  - type: EmitSoundOnUse
+    sound: &PlushieJennSound
+      path: /Audio/Items/Toys/jenn1.ogg
+  - type: EmitSoundOnCollide
+    sound: &PlushieJennSound2
+      path: /Audio/Items/Toys/jenn2.ogg
+  - type: EmitSoundOnLand
+    sound: &PlushieJennSound3
+      path: /Audio/Items/Toys/jenn3.ogg
+  - type: StaminaDamageOnHit
+    damage: 0.8
+  - type: UseDelay
+    delay: 1.5
+  - type: FoodSequenceElement
+    entries:
+      CottonBurger: JennPlushie
+
+- type: entity
+  parent: BasePlushie
   id: PlushieLizard #Weh!
   name: lizard plushie
   description: An adorable stuffed toy that resembles a lizardperson. Made by CentComm as a token initiative to combat speciesism in work environments. "Welcome your new colleagues as you do this plush, with open arms!"
