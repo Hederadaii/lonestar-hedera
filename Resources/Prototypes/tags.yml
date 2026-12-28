@@ -1581,3 +1581,6 @@
 
 - type: Tag
   id: Capacitor
+
+- type: Tag
+  id: AdultToy
